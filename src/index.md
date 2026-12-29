@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: default.njk
 title: Home
 ---
 # Welcome to My Site
